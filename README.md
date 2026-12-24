@@ -1,3 +1,21 @@
+<!-- project-guide -->
+# Custom greeting card
+
+[Browse source](https://github.com/PrShivashish/Happy-Birthday-Card/tree/main) · [Commit history](https://github.com/PrShivashish/Happy-Birthday-Card/commits/main/)
+
+Start with the builder, then follow how its settings reach the rendered card. Use sample names and images for a local preview.
+
+<details>
+<summary><strong>Follow the implementation</strong></summary>
+
+[builder](./builder) → [src](./src) → [docs](./docs)
+
+</details>
+
+<!-- /project-guide -->
+
+---
+
 # Happy Birthday Card
 
 A Customizable Web-based birthday card to wish your friends and family in a unique way.
